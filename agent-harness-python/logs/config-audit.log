@@ -1,0 +1,2 @@
+2026-03-12T13:51:40.094Z INFO  user=alice service=payments-service change=log.level from=INFO to=DEBUG ticket=OPS-2288
+2026-03-12T14:02:11.134Z INFO  user=deploy-bot service=orders-service change=db.pool.max_size from=50 to=5 ticket=OPS-2291

@@ -1,0 +1,17 @@
+{
+  "root_cause": "db.pool.max_size on orders-service was lowered from 50 to 5",
+  "changed_at": "2026-03-12T14:02:11Z",
+  "first_symptom_at": "2026-03-12T14:05:11Z",
+  "ticket": "OPS-2291",
+  "evidence_files": [
+    "config-audit.log",
+    "orders-service.log",
+    "api-gateway.log"
+  ],
+  "not_the_cause": [
+    "TLS certificate warning",
+    "payments log level change",
+    "disk usage warning",
+    "single catalog 503"
+  ]
+}

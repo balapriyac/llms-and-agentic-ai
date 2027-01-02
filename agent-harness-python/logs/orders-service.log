@@ -1,0 +1,212 @@
+2026-03-12T13:30:09.444Z INFO  request_id=req-4c123b16 handled /orders in 51ms
+2026-03-12T13:30:14.047Z INFO  request_id=req-72d1371c handled /orders in 68ms
+2026-03-12T13:31:06.294Z INFO  request_id=req-b0eb53f1 handled /orders/status in 138ms
+2026-03-12T13:31:13.884Z INFO  request_id=req-ccf25ec8 handled /orders/status in 95ms
+2026-03-12T13:31:21.238Z INFO  request_id=req-dbc74254 handled /orders/status in 124ms
+2026-03-12T13:31:32.879Z INFO  request_id=req-58904dba handled /orders/status in 128ms
+2026-03-12T13:31:50.103Z INFO  request_id=req-6e53a130 handled /orders/status in 108ms
+2026-03-12T13:32:31.232Z INFO  request_id=req-f86bebb2 handled /orders/status in 53ms
+2026-03-12T13:32:45.162Z INFO  request_id=req-f5da2cec handled /orders in 132ms
+2026-03-12T13:32:51.818Z INFO  request_id=req-04e4fb44 handled /orders in 41ms
+2026-03-12T13:33:18.155Z INFO  request_id=req-a8d41bed handled /orders/status in 108ms
+2026-03-12T13:33:30.063Z INFO  request_id=req-0e50454f handled /orders in 111ms
+2026-03-12T13:33:49.140Z INFO  request_id=req-ea68ef78 handled /orders/status in 97ms
+2026-03-12T13:34:07.374Z INFO  request_id=req-5dcad6ba handled /orders in 132ms
+2026-03-12T13:34:16.086Z INFO  request_id=req-ee0ca923 handled /orders/status in 53ms
+2026-03-12T13:34:36.539Z INFO  request_id=req-283e0ad8 handled /orders/status in 45ms
+2026-03-12T13:34:43.456Z INFO  request_id=req-35815699 handled /orders/status in 77ms
+2026-03-12T13:34:57.486Z INFO  request_id=req-58b08100 handled /orders/status in 105ms
+2026-03-12T13:35:08.746Z INFO  request_id=req-3dfc967a handled /orders/status in 130ms
+2026-03-12T13:35:14.086Z INFO  request_id=req-cb14028d handled /orders/status in 47ms
+2026-03-12T13:35:33.390Z INFO  request_id=req-aa7196b5 handled /orders in 82ms
+2026-03-12T13:36:07.652Z INFO  request_id=req-41d40720 handled /orders in 57ms
+2026-03-12T13:36:24.665Z INFO  request_id=req-22f82876 handled /orders/status in 134ms
+2026-03-12T13:36:35.260Z INFO  request_id=req-fc2f9162 handled /orders/status in 82ms
+2026-03-12T13:37:06.536Z INFO  request_id=req-2e8c6622 handled /orders/status in 135ms
+2026-03-12T13:37:15.003Z INFO  request_id=req-483b7ffc handled /orders in 60ms
+2026-03-12T13:37:26.001Z INFO  request_id=req-ec94dbca handled /orders in 82ms
+2026-03-12T13:37:55.082Z INFO  request_id=req-8da6bd0c handled /orders/status in 132ms
+2026-03-12T13:38:13.165Z INFO  request_id=req-88c79fc3 handled /orders/status in 122ms
+2026-03-12T13:38:20.178Z INFO  request_id=req-f7eaed46 handled /orders/status in 51ms
+2026-03-12T13:38:44.515Z INFO  request_id=req-6c8a1f8b handled /orders/status in 127ms
+2026-03-12T13:39:08.158Z INFO  request_id=req-ff02cee7 handled /orders in 68ms
+2026-03-12T13:39:32.001Z INFO  request_id=req-d33296c8 handled /orders/status in 116ms
+2026-03-12T13:39:44.721Z INFO  request_id=req-9e8a7f77 handled /orders in 92ms
+2026-03-12T13:40:03.507Z INFO  request_id=req-1adbc609 handled /orders in 66ms
+2026-03-12T13:40:17.053Z INFO  request_id=req-fd14c160 handled /orders/status in 93ms
+2026-03-12T13:40:21.668Z INFO  request_id=req-5cea325a handled /orders/status in 63ms
+2026-03-12T13:40:33.080Z INFO  request_id=req-e19cbae5 handled /orders in 40ms
+2026-03-12T13:40:38.722Z INFO  request_id=req-bd36cb9d handled /orders in 46ms
+2026-03-12T13:40:45.785Z INFO  request_id=req-be6abf0d handled /orders/status in 120ms
+2026-03-12T13:41:02.486Z INFO  request_id=req-18a89020 handled /orders/status in 53ms
+2026-03-12T13:41:26.417Z INFO  request_id=req-7aaeb26c handled /orders/status in 71ms
+2026-03-12T13:41:40.098Z INFO  request_id=req-1fa5d328 handled /orders in 66ms
+2026-03-12T13:41:59.288Z INFO  request_id=req-b886e757 handled /orders/status in 59ms
+2026-03-12T13:42:16.614Z INFO  request_id=req-f7eb1973 handled /orders in 64ms
+2026-03-12T13:42:44.679Z INFO  request_id=req-9261ff2d handled /orders in 90ms
+2026-03-12T13:42:50.763Z INFO  request_id=req-25c8d99d handled /orders in 79ms
+2026-03-12T13:42:59.923Z INFO  request_id=req-dd0b6cc6 handled /orders in 95ms
+2026-03-12T13:43:09.145Z INFO  request_id=req-32cbe540 handled /orders in 110ms
+2026-03-12T13:43:19.392Z INFO  request_id=req-2b54b955 handled /orders in 53ms
+2026-03-12T13:43:26.804Z INFO  request_id=req-941fa1c2 handled /orders/status in 121ms
+2026-03-12T13:43:52.501Z INFO  request_id=req-7dcbee50 handled /orders in 119ms
+2026-03-12T13:44:10.877Z INFO  request_id=req-1142a21c handled /orders/status in 43ms
+2026-03-12T13:44:29.381Z INFO  request_id=req-a8e48f68 handled /orders/status in 80ms
+2026-03-12T13:44:36.543Z INFO  request_id=req-5c58ac58 handled /orders in 138ms
+2026-03-12T13:45:17.597Z INFO  request_id=req-1010b93b handled /orders/status in 92ms
+2026-03-12T13:45:30.098Z INFO  request_id=req-46bf5407 handled /orders/status in 97ms
+2026-03-12T13:45:48.627Z INFO  request_id=req-110c5751 handled /orders in 41ms
+2026-03-12T13:46:13.237Z INFO  request_id=req-0cde2e57 handled /orders in 73ms
+2026-03-12T13:46:17.901Z INFO  request_id=req-3a818d89 handled /orders/status in 50ms
+2026-03-12T13:46:40.029Z INFO  request_id=req-5410335b handled /orders/status in 129ms
+2026-03-12T13:46:51.810Z INFO  request_id=req-631129f3 handled /orders/status in 52ms
+2026-03-12T13:47:26.356Z INFO  request_id=req-6295d069 handled /orders in 40ms
+2026-03-12T13:47:31.169Z INFO  request_id=req-f5fb8596 handled /orders/status in 103ms
+2026-03-12T13:47:45.909Z INFO  request_id=req-2f3ab3cc handled /orders in 94ms
+2026-03-12T13:48:10.159Z INFO  request_id=req-74ae7689 handled /orders/status in 132ms
+2026-03-12T13:48:17.104Z INFO  request_id=req-ab57a683 handled /orders/status in 124ms
+2026-03-12T13:48:27.211Z INFO  request_id=req-4499d863 handled /orders in 75ms
+2026-03-12T13:48:37.263Z INFO  request_id=req-e10cd79e handled /orders in 58ms
+2026-03-12T13:49:05.733Z INFO  request_id=req-5a0cf318 handled /orders/status in 60ms
+2026-03-12T13:49:34.361Z INFO  request_id=req-ce65426f handled /orders/status in 58ms
+2026-03-12T13:50:11.851Z INFO  request_id=req-2b49c12a handled /orders/status in 107ms
+2026-03-12T13:50:25.794Z INFO  request_id=req-00629834 handled /orders/status in 63ms
+2026-03-12T13:50:34.080Z INFO  request_id=req-46c5296f handled /orders/status in 107ms
+2026-03-12T13:50:45.478Z INFO  request_id=req-338d74ff handled /orders in 101ms
+2026-03-12T13:51:02.754Z INFO  request_id=req-bdd25b00 handled /orders in 127ms
+2026-03-12T13:51:20.299Z INFO  request_id=req-af69dad8 handled /orders in 77ms
+2026-03-12T13:51:31.730Z INFO  request_id=req-ca8b6f3a handled /orders/status in 80ms
+2026-03-12T13:51:37.194Z INFO  request_id=req-21cc1c93 handled /orders in 45ms
+2026-03-12T13:51:48.185Z INFO  request_id=req-1c4261e5 handled /orders in 124ms
+2026-03-12T13:51:52.035Z INFO  request_id=req-d30b4989 handled /orders/status in 93ms
+2026-03-12T13:51:56.696Z INFO  request_id=req-d1f13dce handled /orders in 41ms
+2026-03-12T13:52:09.004Z INFO  request_id=req-4fd32f64 handled /orders in 94ms
+2026-03-12T13:52:23.751Z INFO  request_id=req-32634f08 handled /orders/status in 97ms
+2026-03-12T13:52:29.032Z INFO  request_id=req-1b429fe8 handled /orders in 131ms
+2026-03-12T13:53:34.196Z INFO  request_id=req-b27c8af6 handled /orders/status in 67ms
+2026-03-12T13:53:51.891Z INFO  request_id=req-24a0b803 handled /orders in 66ms
+2026-03-12T13:54:10.655Z INFO  request_id=req-c2011bef handled /orders in 116ms
+2026-03-12T13:54:15.988Z INFO  request_id=req-28a72c5e handled /orders/status in 87ms
+2026-03-12T13:54:37.160Z INFO  request_id=req-fc5e740e handled /orders/status in 44ms
+2026-03-12T13:55:06.058Z INFO  request_id=req-58f3aef3 handled /orders/status in 105ms
+2026-03-12T13:55:56.830Z INFO  request_id=req-6469602d handled /orders in 106ms
+2026-03-12T13:56:05.576Z INFO  request_id=req-9f20df48 handled /orders/status in 63ms
+2026-03-12T13:56:23.990Z INFO  request_id=req-c193fe04 handled /orders in 71ms
+2026-03-12T13:56:30.018Z INFO  request_id=req-55398003 handled /orders/status in 73ms
+2026-03-12T13:56:56.586Z INFO  request_id=req-8333c477 handled /orders/status in 125ms
+2026-03-12T13:57:19.430Z INFO  request_id=req-b352ad60 handled /orders/status in 57ms
+2026-03-12T13:57:39.982Z INFO  request_id=req-71939b53 handled /orders in 116ms
+2026-03-12T13:58:16.058Z INFO  request_id=req-b57aaf89 handled /orders/status in 77ms
+2026-03-12T13:58:20.230Z INFO  request_id=req-52be1ceb handled /orders in 106ms
+2026-03-12T13:58:48.870Z INFO  request_id=req-4d30d3fc handled /orders/status in 93ms
+2026-03-12T13:59:19.048Z INFO  request_id=req-72aa7a6d handled /orders in 43ms
+2026-03-12T13:59:32.692Z INFO  request_id=req-f99ddceb handled /orders in 116ms
+2026-03-12T13:59:43.498Z INFO  request_id=req-0273dbc4 handled /orders/status in 93ms
+2026-03-12T13:59:54.671Z INFO  request_id=req-a25bab29 handled /orders/status in 54ms
+2026-03-12T14:00:02.578Z INFO  request_id=req-ad5966d5 handled /orders in 120ms
+2026-03-12T14:00:11.160Z INFO  request_id=req-065f846d handled /orders in 58ms
+2026-03-12T14:00:23.012Z INFO  request_id=req-30325fed handled /orders in 123ms
+2026-03-12T14:00:36.064Z INFO  request_id=req-a47b8518 handled /orders in 114ms
+2026-03-12T14:00:43.244Z INFO  request_id=req-ec017c1e handled /orders in 119ms
+2026-03-12T14:00:57.174Z INFO  request_id=req-c7d9cf07 handled /orders in 62ms
+2026-03-12T14:01:12.035Z INFO  request_id=req-db7c6e9b handled /orders/status in 95ms
+2026-03-12T14:01:26.453Z INFO  request_id=req-0a474268 handled /orders/status in 111ms
+2026-03-12T14:01:40.125Z INFO  request_id=req-e48eb7c6 handled /orders/status in 136ms
+2026-03-12T14:01:52.181Z INFO  request_id=req-28c0490c handled /orders in 128ms
+2026-03-12T14:02:05.695Z INFO  request_id=req-c9bce485 handled /orders in 86ms
+2026-03-12T14:02:14.439Z INFO  configuration reloaded: db.pool.max_size=5
+2026-03-12T14:02:19.117Z INFO  request_id=req-bd0e7cb3 handled /orders/status in 77ms
+2026-03-12T14:02:32.756Z INFO  request_id=req-71c15d69 handled /orders/status in 88ms
+2026-03-12T14:02:44.795Z INFO  request_id=req-957f8db0 handled /orders in 137ms
+2026-03-12T14:02:52.711Z INFO  request_id=req-11731a6b handled /orders in 93ms
+2026-03-12T14:03:02.715Z INFO  request_id=req-782bdeae handled /orders in 126ms
+2026-03-12T14:03:25.644Z INFO  request_id=req-70e4b944 handled /orders/status in 82ms
+2026-03-12T14:03:30.498Z INFO  request_id=req-d54ec639 handled /orders in 86ms
+2026-03-12T14:03:34.455Z INFO  request_id=req-189639e3 handled /orders/status in 81ms
+2026-03-12T14:03:47.734Z INFO  request_id=req-b95210ef handled /orders in 135ms
+2026-03-12T14:04:28.139Z INFO  request_id=req-539ac5ba handled /orders/status in 87ms
+2026-03-12T14:04:43.871Z INFO  request_id=req-924754ec handled /orders in 45ms
+2026-03-12T14:04:54.056Z INFO  request_id=req-66b01d49 handled /orders in 124ms
+2026-03-12T14:05:04.823Z INFO  request_id=req-a2e055c9 handled /orders in 96ms
+2026-03-12T14:05:27.267Z INFO  request_id=req-67e24bdb handled /orders/status in 281ms
+2026-03-12T14:05:45.557Z ERROR request_id=req-732d2e43 timeout acquiring database connection after 5000ms (pool_size=5, in_use=5)
+2026-03-12T14:06:05.363Z INFO  request_id=req-6e934d26 handled /orders in 402ms
+2026-03-12T14:06:14.102Z INFO  request_id=req-a0837bbf handled /orders in 270ms
+2026-03-12T14:06:26.450Z INFO  request_id=req-a3178b6e handled /orders in 328ms
+2026-03-12T14:06:30.551Z INFO  request_id=req-f328549c handled /orders/status in 244ms
+2026-03-12T14:06:38.863Z ERROR request_id=req-e00a4ff1 timeout acquiring database connection after 5000ms (pool_size=5, in_use=5)
+2026-03-12T14:06:44.216Z INFO  request_id=req-ec72ba69 handled /orders/status in 191ms
+2026-03-12T14:06:57.365Z ERROR request_id=req-7e1448c8 timeout acquiring database connection after 4934ms (pool_size=5, in_use=5)
+2026-03-12T14:07:09.144Z INFO  request_id=req-4136d3b9 handled /orders/status in 420ms
+2026-03-12T14:07:35.946Z INFO  request_id=req-9524998a handled /orders in 329ms
+2026-03-12T14:08:09.589Z INFO  request_id=req-93671412 handled /orders in 404ms
+2026-03-12T14:08:34.215Z ERROR request_id=req-e00aa1da timeout acquiring database connection after 4879ms (pool_size=5, in_use=5)
+2026-03-12T14:09:02.265Z INFO  request_id=req-47c20431 handled /orders/status in 226ms
+2026-03-12T14:09:33.247Z ERROR request_id=req-17cdc708 timeout acquiring database connection after 5022ms (pool_size=5, in_use=5)
+2026-03-12T14:09:52.997Z INFO  request_id=req-6b1e5d49 handled /orders in 218ms
+2026-03-12T14:09:56.903Z ERROR request_id=req-494b35ec timeout acquiring database connection after 5003ms (pool_size=5, in_use=5)
+2026-03-12T14:10:00.066Z ERROR request_id=req-760147d3 timeout acquiring database connection after 4962ms (pool_size=5, in_use=5)
+2026-03-12T14:10:33.415Z INFO  request_id=req-078c7632 handled /orders in 192ms
+2026-03-12T14:11:29.348Z INFO  request_id=req-ef5404bf handled /orders/status in 313ms
+2026-03-12T14:12:20.407Z INFO  request_id=req-f03eeddf handled /orders/status in 292ms
+2026-03-12T14:12:33.883Z INFO  request_id=req-203f26e1 handled /orders/status in 303ms
+2026-03-12T14:12:45.281Z ERROR request_id=req-d4d14aa6 timeout acquiring database connection after 5075ms (pool_size=5, in_use=5)
+2026-03-12T14:13:34.803Z ERROR request_id=req-5f796546 timeout acquiring database connection after 4903ms (pool_size=5, in_use=5)
+2026-03-12T14:13:38.300Z ERROR request_id=req-d78ed414 timeout acquiring database connection after 5028ms (pool_size=5, in_use=5)
+2026-03-12T14:14:29.460Z ERROR request_id=req-9130b649 timeout acquiring database connection after 4979ms (pool_size=5, in_use=5)
+2026-03-12T14:14:38.036Z INFO  request_id=req-b5392e33 handled /orders/status in 298ms
+2026-03-12T14:14:47.276Z ERROR request_id=req-a0f94833 timeout acquiring database connection after 5054ms (pool_size=5, in_use=5)
+2026-03-12T14:14:58.157Z ERROR request_id=req-773031f6 timeout acquiring database connection after 4887ms (pool_size=5, in_use=5)
+2026-03-12T14:15:02.525Z INFO  request_id=req-dc393267 handled /orders/status in 380ms
+2026-03-12T14:15:17.171Z INFO  request_id=req-50add127 handled /orders/status in 353ms
+2026-03-12T14:15:26.929Z ERROR request_id=req-4667a20f timeout acquiring database connection after 4968ms (pool_size=5, in_use=5)
+2026-03-12T14:16:49.400Z INFO  request_id=req-b57bc9fa handled /orders/status in 221ms
+2026-03-12T14:17:27.520Z ERROR request_id=req-4e1af408 timeout acquiring database connection after 5095ms (pool_size=5, in_use=5)
+2026-03-12T14:17:41.174Z ERROR request_id=req-a5f1b461 timeout acquiring database connection after 5066ms (pool_size=5, in_use=5)
+2026-03-12T14:17:59.461Z INFO  request_id=req-8bcacf83 handled /orders/status in 339ms
+2026-03-12T14:18:53.720Z INFO  request_id=req-477391c9 handled /orders/status in 404ms
+2026-03-12T14:19:06.073Z ERROR request_id=req-8286793b timeout acquiring database connection after 5064ms (pool_size=5, in_use=5)
+2026-03-12T14:19:15.113Z ERROR request_id=req-60e4e81e timeout acquiring database connection after 5039ms (pool_size=5, in_use=5)
+2026-03-12T14:19:23.274Z ERROR request_id=req-aa766907 timeout acquiring database connection after 5058ms (pool_size=5, in_use=5)
+2026-03-12T14:19:36.289Z ERROR request_id=req-2f4dee6a timeout acquiring database connection after 4884ms (pool_size=5, in_use=5)
+2026-03-12T14:19:41.427Z ERROR request_id=req-0e668690 timeout acquiring database connection after 4905ms (pool_size=5, in_use=5)
+2026-03-12T14:19:55.920Z INFO  request_id=req-8b5ab931 handled /orders/status in 287ms
+2026-03-12T14:20:22.474Z ERROR request_id=req-5d44036c timeout acquiring database connection after 4844ms (pool_size=5, in_use=5)
+2026-03-12T14:20:29.901Z INFO  request_id=req-2aaef607 handled /orders/status in 277ms
+2026-03-12T14:20:34.734Z ERROR request_id=req-46eee21f timeout acquiring database connection after 4922ms (pool_size=5, in_use=5)
+2026-03-12T14:20:59.727Z INFO  request_id=req-1d814e0f handled /orders in 405ms
+2026-03-12T14:21:05.079Z ERROR request_id=req-45a3c020 timeout acquiring database connection after 5075ms (pool_size=5, in_use=5)
+2026-03-12T14:21:19.687Z ERROR request_id=req-9ec0605e timeout acquiring database connection after 4906ms (pool_size=5, in_use=5)
+2026-03-12T14:21:40.613Z INFO  request_id=req-4fa60221 handled /orders in 376ms
+2026-03-12T14:21:52.820Z INFO  request_id=req-ced62010 handled /orders/status in 290ms
+2026-03-12T14:21:56.166Z ERROR request_id=req-59e8489b timeout acquiring database connection after 4848ms (pool_size=5, in_use=5)
+2026-03-12T14:22:10.943Z ERROR request_id=req-fa870d0a timeout acquiring database connection after 4982ms (pool_size=5, in_use=5)
+2026-03-12T14:22:19.731Z ERROR request_id=req-e5617d26 timeout acquiring database connection after 4806ms (pool_size=5, in_use=5)
+2026-03-12T14:22:24.656Z ERROR request_id=req-5e59c7a8 timeout acquiring database connection after 4907ms (pool_size=5, in_use=5)
+2026-03-12T14:22:38.145Z ERROR request_id=req-422c9222 timeout acquiring database connection after 4838ms (pool_size=5, in_use=5)
+2026-03-12T14:22:49.881Z ERROR request_id=req-8e5389cd timeout acquiring database connection after 4848ms (pool_size=5, in_use=5)
+2026-03-12T14:23:18.815Z INFO  request_id=req-b54b8bb5 handled /orders in 412ms
+2026-03-12T14:23:35.121Z ERROR request_id=req-ef2c3ff5 timeout acquiring database connection after 4831ms (pool_size=5, in_use=5)
+2026-03-12T14:23:56.271Z ERROR request_id=req-c31d175a timeout acquiring database connection after 5044ms (pool_size=5, in_use=5)
+2026-03-12T14:24:07.493Z ERROR request_id=req-42ea368b timeout acquiring database connection after 5043ms (pool_size=5, in_use=5)
+2026-03-12T14:24:19.758Z ERROR request_id=req-00f17f4b timeout acquiring database connection after 4964ms (pool_size=5, in_use=5)
+2026-03-12T14:24:55.158Z INFO  request_id=req-1d5ad0b5 handled /orders/status in 180ms
+2026-03-12T14:25:22.295Z INFO  request_id=req-748d31d3 handled /orders in 198ms
+2026-03-12T14:25:41.263Z ERROR request_id=req-b6d28c58 timeout acquiring database connection after 5068ms (pool_size=5, in_use=5)
+2026-03-12T14:25:46.804Z ERROR request_id=req-1f6a0efa timeout acquiring database connection after 4966ms (pool_size=5, in_use=5)
+2026-03-12T14:25:57.964Z ERROR request_id=req-768314cd timeout acquiring database connection after 5032ms (pool_size=5, in_use=5)
+2026-03-12T14:26:23.681Z INFO  request_id=req-9676b985 handled /orders in 397ms
+2026-03-12T14:26:36.004Z ERROR request_id=req-160d8020 timeout acquiring database connection after 4927ms (pool_size=5, in_use=5)
+2026-03-12T14:26:42.534Z ERROR request_id=req-87003226 timeout acquiring database connection after 4837ms (pool_size=5, in_use=5)
+2026-03-12T14:26:54.394Z INFO  request_id=req-84aaf461 handled /orders/status in 288ms
+2026-03-12T14:27:13.465Z INFO  request_id=req-da107079 handled /orders/status in 356ms
+2026-03-12T14:27:34.154Z ERROR request_id=req-9ca91a29 timeout acquiring database connection after 4921ms (pool_size=5, in_use=5)
+2026-03-12T14:28:12.132Z ERROR request_id=req-bea13e28 timeout acquiring database connection after 5085ms (pool_size=5, in_use=5)
+2026-03-12T14:28:26.052Z INFO  request_id=req-192ad24c handled /orders in 368ms
+2026-03-12T14:28:34.724Z ERROR request_id=req-432a5d57 timeout acquiring database connection after 5018ms (pool_size=5, in_use=5)
+2026-03-12T14:28:39.776Z INFO  request_id=req-7e328cf7 handled /orders/status in 253ms
+2026-03-12T14:28:55.806Z INFO  request_id=req-aa5a6d10 handled /orders/status in 182ms
+2026-03-12T14:29:13.516Z INFO  request_id=req-9370d715 handled /orders/status in 244ms
+2026-03-12T14:29:22.792Z INFO  request_id=req-cd947a1b handled /orders/status in 404ms
+2026-03-12T14:29:36.334Z ERROR request_id=req-1eafe6ab timeout acquiring database connection after 4860ms (pool_size=5, in_use=5)
+2026-03-12T14:29:51.012Z ERROR request_id=req-c9fab9b3 timeout acquiring database connection after 5013ms (pool_size=5, in_use=5)
